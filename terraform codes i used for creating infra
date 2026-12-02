@@ -1,0 +1,37 @@
+istory
+    1  terraform -v
+    2  aws configure
+    3  whoami
+    4  wsl
+    5  wsl
+    6  wsl
+    7  wsl
+    8  terraform --v
+    9  terraform -v
+   10  git clone https://github.com/sagarpawar2827-hub/terraformcode
+   11  git clone https://github.com/sagarpawar2827-hub/terraform_infra_code
+   12  cd terraform_infra_code/
+   13  ls
+   14  cd createuser/
+   15  ls
+   16  terraform init
+   17  terraform init
+   18  terraform validate
+   19  terraform plan
+   20  terraform init
+   21  terraform plan
+   22  terraform plan
+   23  terraform apply
+   24  cd ..
+   25  ls
+   26  cd ec2/
+   27  terraform init
+   28  terraform plan
+   29  terraform apply
+   30  terraform init
+   31  terraform plan
+   32  terraform apply
+   33  terraform destroy
+   34  cd ..
+   35  cd createuser/
+   36  history
